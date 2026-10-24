@@ -2,6 +2,9 @@
   "name": "consent.colognifornia.com",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": "^24"
+  },
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "start": "node --import ./dist/src/sentry/instrument.js dist/src/index.js",
